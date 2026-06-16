@@ -1,5 +1,10 @@
 .claude/
+.obsidian/
+.trash/
 .env
 node_modules/
 __pycache__/
 *.pyc
+.DS_Store
+raw/assets/*
+!raw/assets/.gitkeep
